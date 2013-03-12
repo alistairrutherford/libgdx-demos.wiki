@@ -27,7 +27,7 @@ https://code.google.com/p/box2d-editor/downloads/detail?name=libgdx-fixtureatlas
 
 Then you will need to install it into your local repository
 
-mvn install:install-file -Dfile=libs\fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=fixture-atlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
+mvn install:install-file -Dfile=libs\fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=libgdx-fixtureatlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 
 Build
 -----
