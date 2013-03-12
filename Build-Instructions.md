@@ -1,23 +1,33 @@
 Pre-requisites
 --------------
 
-A) The project is fully mavenized with all of the libraries you will need with one exception. The "tween engine" will have to be installed into your local respository.
+1. netthreads-libgdx
+--------------------
 
-Download the tween engine distribution from the tween-engine Google code site here:
+The demos use the netthreads-libgdx library. If you don't have this already you will have to build it.
 
-https://code.google.com/p/java-universal-tween-engine/downloads/list
+The project is here:
 
-Unzip the jar files.
+https://github.com/alistairrutherford/netthreads-libgdx
 
-You will need to install these to your local repository. I have bundled a batch file which illustrates how to do this but basically it's the following:
+The build instructins are here:
 
-mvn install:install-file -Dfile=libs\tween-engine-api.jar -DgroupId=aurelienribon.tweenengine -DartifactId=tween-engine-api -Dversion=6.3.3 -Dpackaging=jar -DgeneratePom=true
+https://github.com/alistairrutherford/netthreads-libgdx/wiki/Build-Instructions
 
-mvn install:install-file -Dfile=libs\tween-engine-api-sources.jar -DgroupId=aurelienribon.tweenengine -DartifactId=tween-engine-api-sources -Dversion=6.3.3 -Dpackaging=jar -DgeneratePom=true
+2. FixtureAtlas
+---------------
 
-B) Build the netthreads-libgdx library and install to your local repo:
+The box2d-test demo makes use of the FixtureAtlas class from here:
 
-mvn install
+https://code.google.com/p/box2d-editor/
+
+You will need to download the jar from here:
+
+https://code.google.com/p/box2d-editor/downloads/detail?name=libgdx-fixtureatlas-1.0.zip&can=2&q=
+
+Then you will need to install it into your local repository
+
+mvn install:install-file -Dfile=libs\fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=fixture-atlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 
 Build
 -----
@@ -25,4 +35,3 @@ Build
 The demos use the LibGDX maven archetype so you can build the different targets using the instructions here:
 
 https://code.google.com/p/libgdx/wiki/MavenProjectSetup
-
