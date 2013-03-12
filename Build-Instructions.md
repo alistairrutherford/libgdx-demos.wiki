@@ -4,13 +4,13 @@ Pre-requisites
 1. netthreads-libgdx
 --------------------
 
-The demos use the netthreads-libgdx library. If you don't have this already you will have to build it.
+The demos use the netthreads-libgdx library. If you don't have this already you will have to build it and install it into your local maven repository. Just follow the build instructions.
 
 The project is here:
 
 https://github.com/alistairrutherford/netthreads-libgdx
 
-The build instructins are here:
+The build instructions are here:
 
 https://github.com/alistairrutherford/netthreads-libgdx/wiki/Build-Instructions
 
@@ -23,11 +23,11 @@ https://code.google.com/p/box2d-editor/
 
 You will need to download the jar from here:
 
-https://code.google.com/p/box2d-editor/downloads/detail?name=libgdx-fixtureatlas-1.0.zip&can=2&q=
+https://code.google.com/p/box2d-editor/downloads/detail?name=libgdx-fixtureatlas-1.0.zip
 
 Then you will need to install it into your local repository
 
-mvn install:install-file -Dfile=libs\fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=libgdx-fixtureatlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
+mvn install:install-file -Dfile=fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=libgdx-fixtureatlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 
 Build
 -----
