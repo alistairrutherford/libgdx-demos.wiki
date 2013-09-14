@@ -27,7 +27,7 @@ https://code.google.com/p/box2d-editor/downloads/detail?name=libgdx-fixtureatlas
 
 Then you will need to install it into your local repository
 
-**mvn install:install-file -Dfile=fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=libgdx-fixtureatlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true**
+    mvn install:install-file -Dfile=fixture-atlas.jar -DgroupId=aurelienribon.fixtureatlas -DartifactId=libgdx-fixtureatlas -Dversion=1.0.0 -Dpackaging=jar -DgeneratePom=true
 
 Build
 -----
@@ -46,4 +46,4 @@ You will also have to ensure the **M2_REPO** class path variable is set in your 
 
     Window->Preferences->Java->Build Path->Classpath Variables
 
-Add **M2_REPO**. The path you put in is the path to your local repo e.g. **c:\Users\Alistair\.m2\repo** (for windows, I have no idea what it would be for Mac or Linux).
+Add **M2_REPO**. Enter the path to your local repo e.g. **c:\Users\Alistair\.m2\repo** (for windows, I have no idea what it would be for Mac or Linux).
