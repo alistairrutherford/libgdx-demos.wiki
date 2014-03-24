@@ -34,7 +34,7 @@ Build
 
 The demos use the LibGDX maven archetype so you can build the different targets using the instructions here:
 
-https://code.google.com/p/libgdx/wiki/MavenProjectSetup
+https://github.com/libgdx/libgdx/wiki/Maven-integration
 
 Eclipse
 -------
