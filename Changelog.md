@@ -10,4 +10,4 @@ The core library and demos have all been updated to work with v1.2.0 of LibGDX. 
 
 Fixed bug in the core library which was causing the screen to not resize between transitions. Update your core lib and rebuild. 
 
-The setWidth and setHeight calls for the Director have been replaced with a single setWidthHeight which will generate the initial viewport. This must be done before any Scenes are added as it fixes the screen size upoon which any stretching etc will be applied when you resize the application window.
+The setWidth and setHeight calls for the Director have been replaced with a single setWidthHeight which will generate the initial viewport. This must be done before any Scenes are added as it fixes the screen size upon which any stretching etc will be applied when you resize the application window.
