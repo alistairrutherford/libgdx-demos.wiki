@@ -34,6 +34,6 @@ To open in Android Studio simply import the project.
 Build
 -----
 
-The demos use the LibGDX maven archetype so you can build the different targets using the instructions here:
+To build the appropriate target follow the instructions here:
 
-https://github.com/libgdx/libgdx/wiki/Maven-integration
+https://github.com/libgdx/libgdx/wiki/Gradle-on-the-Commandline
