@@ -27,9 +27,9 @@ Android Studio
 ---------------
 To open in Android Studio simply import the project.
 
-*NOTE* For a build target which is not Android you will have to set the working folder as the 'assets' folder under the 'android' source code folder.
+*NOTE*: For a build target which is not Android you will have to set the working folder as the 'assets' folder under the 'android' source code folder.
 
-*NOTE* The GWT target does not work. This is because the project uses Guice. I am planning to switch to a difference dependancy insertion framework in the near future which should resolve this.
+*NOTE*: The GWT target does not work. This is because the project uses Guice. I am planning to switch to a difference dependancy insertion framework in the near future which should resolve this.
 
 Build
 -----
