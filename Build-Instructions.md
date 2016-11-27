@@ -40,4 +40,10 @@ https://github.com/libgdx/libgdx/wiki/Gradle-on-the-Commandline
 
 At the moment the only targets which will compile are desktop and android:
 
+Desktop
+-------
 *gradlew desktop:run*
+
+Android
+--------
+- Set the local.properties sdk to the path of your Android sdk (where appropriate)
