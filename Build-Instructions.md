@@ -37,3 +37,7 @@ Build
 To build the appropriate target follow the instructions here:
 
 https://github.com/libgdx/libgdx/wiki/Gradle-on-the-Commandline
+
+At the moment the only targets which will compile are desktop and android:
+
+*gradlew desktop:run*
